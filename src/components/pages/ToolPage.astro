@@ -13,14 +13,17 @@ import ToolIcon from '../common/ToolIcon.astro';
 
 import VideoToMp3 from '../tools/VideoToMp3';
 import WebmToMp4 from '../tools/WebmToMp4';
+import MovToMp4 from '../tools/MovToMp4';
 import VideoCompressor from '../tools/VideoCompressor';
 import VideoTrimmer from '../tools/VideoTrimmer';
 import AudioJoiner from '../tools/AudioJoiner';
 import Mp3Cutter from '../tools/Mp3Cutter';
+import AudioCompressor from '../tools/AudioCompressor';
 import WavToMp3 from '../tools/WavToMp3';
 import M4aToMp3 from '../tools/M4aToMp3';
 import ImageCompressor from '../tools/ImageCompressor';
 import WebpToJpg from '../tools/WebpToJpg';
+import PngToJpg from '../tools/PngToJpg';
 import HeicToJpg from '../tools/HeicToJpg';
 import ImageResizer from '../tools/ImageResizer';
 
@@ -136,14 +139,17 @@ const relatedTools = registry.related.map((slug) => ({
       <div class="rounded-3xl border border-[#9DB2BF]/65 bg-white p-5 shadow-xl shadow-[#27374D]/8 sm:p-8 dark:border-[#526D82]/70 dark:bg-[#1D2A3B] dark:shadow-black/30">
         {toolSlug === 'video-to-mp3' && <VideoToMp3 client:idle labels={ui.toolUi} />}
         {toolSlug === 'webm-to-mp4' && <WebmToMp4 client:idle labels={ui.toolUi} />}
+        {toolSlug === 'mov-to-mp4' && <MovToMp4 client:idle labels={ui.toolUi} />}
         {toolSlug === 'video-compressor' && <VideoCompressor client:idle labels={ui.toolUi} />}
         {toolSlug === 'video-trimmer' && <VideoTrimmer client:idle labels={ui.toolUi} />}
         {toolSlug === 'audio-joiner' && <AudioJoiner client:idle labels={ui.toolUi} />}
         {toolSlug === 'mp3-cutter' && <Mp3Cutter client:idle labels={ui.toolUi} />}
+        {toolSlug === 'audio-compressor' && <AudioCompressor client:idle labels={ui.toolUi} />}
         {toolSlug === 'wav-to-mp3' && <WavToMp3 client:idle labels={ui.toolUi} />}
         {toolSlug === 'm4a-to-mp3' && <M4aToMp3 client:idle labels={ui.toolUi} />}
         {toolSlug === 'image-compressor' && <ImageCompressor client:idle labels={ui.toolUi} />}
         {toolSlug === 'webp-to-jpg' && <WebpToJpg client:idle labels={ui.toolUi} />}
+        {toolSlug === 'png-to-jpg' && <PngToJpg client:idle labels={ui.toolUi} />}
         {toolSlug === 'heic-to-jpg' && <HeicToJpg client:idle labels={ui.toolUi} />}
         {toolSlug === 'image-resizer' && <ImageResizer client:idle labels={ui.toolUi} />}
       </div>

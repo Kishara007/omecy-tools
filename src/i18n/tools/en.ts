@@ -773,4 +773,196 @@ export const toolsEn: ToolDictionary = {
     ],
     relatedTitle: 'Related Media Tools on OMECY',
   },
+
+  'mov-to-mp4': {
+    name: 'MOV to MP4 Converter',
+    shortName: 'MOV to MP4',
+    cardDesc: 'Convert Apple QuickTime and iPhone MOV videos into universal H.264 MP4 files locally.',
+    meta: {
+      title: 'MOV to MP4 Converter – Convert QuickTime Locally | OMECY',
+      description:
+        'Convert iPhone and QuickTime MOV videos to universal H.264 MP4 right in your browser. Instant, free, and 100% private with zero file uploads.',
+      h1: 'MOV to MP4 Converter',
+      subtitle:
+        'Convert Apple QuickTime and iPhone MOV videos into universally playable H.264 MP4 files directly in your browser.',
+    },
+    howToTitle: 'How to Use MOV to MP4 Converter',
+    howToSteps: [
+      'Drop your .mov video into the upload box above or click Choose File—local conversion starts automatically.',
+      'Preview the ready MP4 clip right away, or expand More Settings to switch between Fast, Balanced, and High Quality presets and click Apply.',
+      'Click Download MP4 to save your universally compatible video directly to your device.',
+    ],
+    whyLocalTitle: 'Why Convert MOV to MP4 Locally with OMECY?',
+    whyLocalPoints: [
+      {
+        title: 'Private iPhone & Mac Recordings',
+        body: 'Family videos, screen captures, and client footage stay strictly inside your browser tab instead of being uploaded to unknown cloud servers.',
+      },
+      {
+        title: 'No Slow Video Upload Bars',
+        body: 'MOV files are often hundreds of megabytes. Local WebAssembly transcoding begins immediately from disk with zero upload wait.',
+      },
+      {
+        title: 'Plays Everywhere Without Plugins',
+        body: 'Exports standard H.264 video with AAC audio and faststart streaming headers for Windows, Android, smart TVs, Discord, and web uploads.',
+      },
+    ],
+    aboutTitle: 'About Converting Apple MOV Files to Standard MP4',
+    aboutParagraphs: [
+      'MOV is Apple’s native QuickTime container used by iPhone cameras, macOS Screen Recording, iMovie, and Final Cut Pro. While MOV handles high-bitrate edits smoothly inside Apple ecosystems, Windows media players, Android phones, social platforms, and office presentation apps frequently reject MOV files or fail to play their audio tracks.',
+      'Converting MOV to MP4 with H.264 (yuv420p) video and AAC audio turns those recordings into the most universally supported video format on the web. OMECY enables the MP4 faststart flag so your converted clip begins playback immediately when shared online or embedded on websites.',
+    ],
+    faqTitle: 'Frequently Asked Questions',
+    faqs: [
+      {
+        question: 'Are my MOV videos uploaded to a server during conversion?',
+        answer:
+          'No. OMECY converts your MOV file completely inside your web browser using a lazy-loaded WebAssembly engine, so your footage never leaves your device.',
+      },
+      {
+        question: 'Does this work with iPhone and macOS QuickTime MOV recordings?',
+        answer:
+          'Yes. It converts standard iPhone camera clips, macOS QuickTime screen recordings, and exported MOV videos into widely compatible H.264 + AAC MP4 files.',
+      },
+      {
+        question: 'Will converting MOV to MP4 reduce file size too?',
+        answer:
+          'Often yes. Re-encoding bulky QuickTime recordings into H.264 MP4 using the Balanced or Fast preset typically produces a significantly smaller file while preserving crisp visual clarity.',
+      },
+      {
+        question: 'Can I change quality settings after my video finishes converting?',
+        answer:
+          'Yes. Open More Settings below the preview player, choose Fast, Balanced, or High Quality, and click Apply to regenerate the MP4 immediately.',
+      },
+    ],
+    relatedTitle: 'Related Media Tools on OMECY',
+  },
+
+  'audio-compressor': {
+    name: 'MP3 / Audio Compressor',
+    shortName: 'Audio Compressor',
+    cardDesc: 'Shrink MP3, WAV, and M4A audio files locally with adjustable bitrate and bulk ZIP export.',
+    meta: {
+      title: 'MP3 & Audio Compressor – Shrink Audio File Size | OMECY',
+      description:
+        'Compress MP3, WAV, and M4A audio files right inside your browser to shrink file sizes for email, podcasts, and sharing—free with zero uploads.',
+      h1: 'MP3 / Audio Compressor',
+      subtitle:
+        'Shrink heavy MP3, WAV, M4A, and OGG audio files into lightweight MP3 tracks directly in your browser with zero uploads.',
+    },
+    howToTitle: 'How to Use MP3 / Audio Compressor',
+    howToSteps: [
+      'Drop one or more MP3, WAV, M4A, or OGG tracks above—OMECY immediately compresses them locally at a compact 96 kbps bitrate.',
+      'Check the live file-size savings and built-in audio player, or open More Settings to pick 64, 96, 128, or 192 kbps and click Apply.',
+      'Download individual compressed MP3 tracks or save an entire batch at once with Download All (ZIP).',
+    ],
+    whyLocalTitle: 'Why Compress Audio Locally with OMECY?',
+    whyLocalPoints: [
+      {
+        title: 'Confidential Voice & Podcast Safety',
+        body: 'Private meetings, unreleased demos, and client voiceovers are decoded and re-encoded solely inside your browser memory.',
+      },
+      {
+        title: 'Instant Native Web Audio Speed',
+        body: 'Uses your browser’s built-in Web Audio decoder paired with a lightweight local MP3 encoder for fast multi-file compression.',
+      },
+      {
+        title: 'Email & Messaging Ready Sizes',
+        body: 'Cut large 320 kbps recordings or uncompressed voice notes by up to 70% so they attach cleanly to email, WhatsApp, or Discord.',
+      },
+    ],
+    aboutTitle: 'About Reducing Audio File Size Without Ruining Clarity',
+    aboutParagraphs: [
+      'Audio file size is governed primarily by bitrate—the number of kilobits stored per second of sound. Studio WAV recordings and 320 kbps MP3 files preserve maximum musical nuance, but they quickly exceed email attachment caps, slow down web pages, and consume unnecessary mobile storage when sharing spoken audio.',
+      'Selecting the ideal target bitrate depends on what you are compressing. Voice memos, audiobooks, and lectures remain clean and intelligible at 64 kbps or 96 kbps while shrinking dramatically. Podcasts with intro music and everyday songs hit a great balance at 128 kbps, while 192 kbps retains richer stereo detail for music sharing.',
+    ],
+    faqTitle: 'Frequently Asked Questions',
+    faqs: [
+      {
+        question: 'Which audio formats can I compress with this tool?',
+        answer:
+          'You can compress MP3, WAV, M4A, OGG, AAC, and FLAC files locally and export them as compact, universally playable MP3 tracks.',
+      },
+      {
+        question: 'What bitrate gives the best balance between size and quality?',
+        answer:
+          'Use 64 kbps or 96 kbps for speech, voice notes, and long meetings, 128 kbps for podcasts and casual music, or 192 kbps when preserving richer musical detail.',
+      },
+      {
+        question: 'Can I compress multiple audio files at the same time?',
+        answer:
+          'Yes. Drop multiple tracks at once or use Add More Files, preview each compressed track individually, and download the entire batch as a single ZIP archive.',
+      },
+      {
+        question: 'Do my audio recordings leave my computer or phone?',
+        answer:
+          'Never. All decoding and MP3 compression happens 100% locally in your browser with zero server uploads or cloud storage.',
+      },
+    ],
+    relatedTitle: 'Related Media Tools on OMECY',
+  },
+
+  'png-to-jpg': {
+    name: 'PNG to JPG Converter',
+    shortName: 'PNG to JPG',
+    cardDesc: 'Bulk convert heavy PNG images into compact JPG photos locally with custom transparency fill.',
+    meta: {
+      title: 'PNG to JPG Converter – Bulk Convert PNG Locally | OMECY',
+      description:
+        'Convert transparent PNG graphics and screenshots into lightweight JPG images in bulk right in your browser with custom background fill and zero uploads.',
+      h1: 'PNG to JPG Converter',
+      subtitle:
+        'Convert bulky PNG screenshots and transparent graphics into lightweight JPG photos in bulk—100% locally in your browser.',
+    },
+    howToTitle: 'How to Use PNG to JPG Converter',
+    howToSteps: [
+      'Drop one or more .png images into the box above—conversion to crisp JPG starts instantaneously on your device.',
+      'Review the exact file-size reduction, or open More Settings to customize JPG quality and transparent background fill color, then click Apply.',
+      'Click Download JPG on individual photos or export every converted file together via Download All (ZIP).',
+    ],
+    whyLocalTitle: 'Why Convert PNG to JPG Locally with OMECY?',
+    whyLocalPoints: [
+      {
+        title: 'Zero-Upload Screenshot Privacy',
+        body: 'Invoices, ID scans, app mockups, and personal screenshots stay strictly inside your browser tab with zero remote transmission.',
+      },
+      {
+        title: 'Clean Transparency Background Fill',
+        body: 'Because JPG does not support alpha transparency, OMECY paints transparent PNG regions with crisp white—or any custom hex color you pick—so edges never turn black.',
+      },
+      {
+        title: 'Instant Bulk Conversion & ZIP Export',
+        body: 'Hardware-accelerated HTML5 Canvas converts dozens of large PNG screenshots in milliseconds with single-click ZIP download.',
+      },
+    ],
+    aboutTitle: 'About Converting Lossless PNG Files to Compact JPG',
+    aboutParagraphs: [
+      'PNG uses lossless compression and supports alpha transparency, making it ideal for UI design assets, logos, and crisp text screenshots—but those exact qualities often result in multi-megabyte files for photographic scenes or full-screen captures. Many online forms, marketplaces, and CMS uploaders require smaller JPG files instead.',
+      'Converting PNG to JPG replaces lossless pixel storage with efficient photographic compression, frequently shrinking file size by 60% to 85% with virtually indistinguishable visual quality at 85%–90%. Choosing a clean background fill color in More Settings ensures transparent icons and cutouts blend seamlessly onto white or branded canvases.',
+    ],
+    faqTitle: 'Frequently Asked Questions',
+    faqs: [
+      {
+        question: 'What happens to transparent areas when converting PNG to JPG?',
+        answer:
+          'Since JPG does not support transparency, OMECY automatically fills transparent pixels with solid white (#FFFFFF) by default, and you can choose black or any custom color inside More Settings.',
+      },
+      {
+        question: 'How much smaller will my JPG files be compared to PNG?',
+        answer:
+          'Photographic PNGs and detailed desktop screenshots typically shrink by 60% to 85% when converted to JPG at 85%–90% quality.',
+      },
+      {
+        question: 'Can I convert multiple PNG files to JPG at once?',
+        answer:
+          'Yes. Drop an entire folder of PNG images or click Add More Files to convert them all instantly and save everything in one ZIP file.',
+      },
+      {
+        question: 'Are my PNG images uploaded to any external server?',
+        answer:
+          'No. Every conversion runs locally inside your browser using the native HTML5 Canvas API, so your files never leave your device.',
+      },
+    ],
+    relatedTitle: 'Related Media Tools on OMECY',
+  },
 };

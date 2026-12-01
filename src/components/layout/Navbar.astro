@@ -1,5 +1,13 @@
 ---
-import { CATEGORY_HUB_SLUGS, getLocaleMeta, LOCALES, SITE, type LocaleCode } from '../../config/site';
+import {
+  CATEGORY_HUB_SLUGS,
+  getLocaleMeta,
+  LOCALES,
+  SITE,
+  TOOL_MAP,
+  type LocaleCode,
+  type ToolSlug,
+} from '../../config/site';
 import { getUi } from '../../i18n';
 import { localizePath } from '../../i18n/utils';
 
@@ -17,15 +25,10 @@ const videoHref = localizePath(locale, CATEGORY_HUB_SLUGS.video);
 const audioHref = localizePath(locale, CATEGORY_HUB_SLUGS.audio);
 const imageHref = localizePath(locale, CATEGORY_HUB_SLUGS.image);
 
-const isVideoActive =
-  currentSlug === 'video-tools' ||
-  ['video-to-mp3', 'webm-to-mp4', 'video-compressor', 'video-trimmer'].includes(currentSlug);
-const isAudioActive =
-  currentSlug === 'audio-tools' ||
-  ['audio-joiner', 'mp3-cutter', 'wav-to-mp3', 'm4a-to-mp3'].includes(currentSlug);
-const isImageActive =
-  currentSlug === 'image-tools' ||
-  ['image-compressor', 'webp-to-jpg', 'heic-to-jpg', 'image-resizer'].includes(currentSlug);
+const activeCategory = TOOL_MAP[currentSlug as ToolSlug]?.category;
+const isVideoActive = currentSlug === 'video-tools' || activeCategory === 'video';
+const isAudioActive = currentSlug === 'audio-tools' || activeCategory === 'audio';
+const isImageActive = currentSlug === 'image-tools' || activeCategory === 'image';
 ---
 
 <header class="sticky top-0 z-40 border-b border-[#9DB2BF]/45 bg-[#FFFFFF]/90 backdrop-blur-md dark:border-[#526D82]/45 dark:bg-[#121A26]/90" data-navbar-root>

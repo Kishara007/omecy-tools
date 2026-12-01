@@ -44,7 +44,7 @@ export const uiFr: UiDictionary = {
     exploreVideo: 'Explorer les outils vidéo',
     exploreAudio: 'Explorer les outils audio',
     exploreImage: 'Explorer les outils image',
-    allToolsHeading: 'Les 12 utilitaires multimédias dans le navigateur',
+    allToolsHeading: 'Les 15 utilitaires multimédias dans le navigateur',
     allToolsSubheading:
       'Choisissez un outil ci-dessous pour démarrer immédiatement. Chaque utilitaire traite vos fichiers directement dans votre onglet.',
     whyHeading: 'Conçu pour la vitesse, la confidentialité et la simplicité',
@@ -75,7 +75,7 @@ export const uiFr: UiDictionary = {
     video: {
       name: 'Outils vidéo',
       navLabel: 'Vidéo',
-      badge: '4 utilitaires vidéo locaux',
+      badge: '5 utilitaires vidéo locaux',
       meta: {
         title: 'Outils vidéo en ligne – Convertir et compresser | OMECY',
         description:
@@ -106,7 +106,7 @@ export const uiFr: UiDictionary = {
     audio: {
       name: 'Outils audio',
       navLabel: 'Audio',
-      badge: '4 utilitaires audio locaux',
+      badge: '5 utilitaires audio locaux',
       meta: {
         title: 'Outils audio en ligne – Couper, fusionner & MP3 | OMECY',
         description:
@@ -137,7 +137,7 @@ export const uiFr: UiDictionary = {
     image: {
       name: 'Outils image',
       navLabel: 'Image',
-      badge: '4 utilitaires image locaux',
+      badge: '5 utilitaires image locaux',
       meta: {
         title: 'Outils image en ligne – Compresser et convertir | OMECY',
         description:

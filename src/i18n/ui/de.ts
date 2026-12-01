@@ -44,7 +44,7 @@ export const uiDe: UiDictionary = {
     exploreVideo: 'Videotools entdecken',
     exploreAudio: 'Audiotools entdecken',
     exploreImage: 'Bildtools entdecken',
-    allToolsHeading: 'Alle 12 Medien-Tools für den Browser',
+    allToolsHeading: 'Alle 15 Medien-Tools für den Browser',
     allToolsSubheading:
       'Wählen Sie unten ein spezialisiertes Tool aus und legen Sie sofort los. Jede Funktion verarbeitet Dateien direkt in Ihrem Browser-Tab.',
     whyHeading: 'Gemacht für Tempo, Datenschutz und Einfachheit',
@@ -75,7 +75,7 @@ export const uiDe: UiDictionary = {
     video: {
       name: 'Videotools',
       navLabel: 'Video',
-      badge: '4 lokale Videotools',
+      badge: '5 lokale Videotools',
       meta: {
         title: 'Kostenlose Online-Videotools – Schneiden & MP4 | OMECY',
         description:
@@ -106,7 +106,7 @@ export const uiDe: UiDictionary = {
     audio: {
       name: 'Audiotools',
       navLabel: 'Audio',
-      badge: '4 lokale Audiotools',
+      badge: '5 lokale Audiotools',
       meta: {
         title: 'Kostenlose Online-Audiotools – MP3 & Schneiden | OMECY',
         description:
@@ -137,7 +137,7 @@ export const uiDe: UiDictionary = {
     image: {
       name: 'Bildtools',
       navLabel: 'Bild',
-      badge: '4 lokale Bildtools',
+      badge: '5 lokale Bildtools',
       meta: {
         title: 'Kostenlose Online-Bildtools – Fotos verkleinern | OMECY',
         description:

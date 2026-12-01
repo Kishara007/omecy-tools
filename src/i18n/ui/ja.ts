@@ -44,7 +44,7 @@ export const uiJa: UiDictionary = {
     exploreVideo: '動画ツールを見る',
     exploreAudio: '音声ツールを見る',
     exploreImage: '画像ツールを見る',
-    allToolsHeading: '全12種類のブラウザ完結メディアツール',
+    allToolsHeading: '全15種類のブラウザ完結メディアツール',
     allToolsSubheading:
       '目的に合ったツールを選んで今すぐ開始できます。すべての処理はお使いのブラウザタブ内で完結します。',
     whyHeading: '速さ・プライバシー・使いやすさを追求した設計',
@@ -75,7 +75,7 @@ export const uiJa: UiDictionary = {
     video: {
       name: '動画ツール',
       navLabel: '動画',
-      badge: 'ローカル動画ツール 4種',
+      badge: 'ローカル動画ツール 5種',
       meta: {
         title: '無料オンライン動画変換・圧縮・トリミングツール – サーバー送信なしでブラウザ内高速処理 | OMECY',
         description:
@@ -106,7 +106,7 @@ export const uiJa: UiDictionary = {
     audio: {
       name: '音声ツール',
       navLabel: '音声',
-      badge: 'ローカル音声ツール 4種',
+      badge: 'ローカル音声ツール 5種',
       meta: {
         title: '無料オンライン音声編集・カット・結合・MP3変換ツール – 登録不要でブラウザ内安全処理 | OMECY',
         description:
@@ -137,7 +137,7 @@ export const uiJa: UiDictionary = {
     image: {
       name: '画像ツール',
       navLabel: '画像',
-      badge: 'ローカル画像ツール 4種',
+      badge: 'ローカル画像ツール 5種',
       meta: {
         title: '無料オンライン画像圧縮・リサイズ・HEIC/WebP変換ツール – ブラウザ内ローカル一括処理 | OMECY',
         description:

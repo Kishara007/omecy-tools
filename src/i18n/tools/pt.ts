@@ -773,4 +773,196 @@ export const toolsPt: ToolDictionary = {
     ],
     relatedTitle: 'Outras ferramentas de mídia no OMECY',
   },
+
+  'mov-to-mp4': {
+    name: 'Conversor de MOV para MP4',
+    shortName: 'MOV para MP4',
+    cardDesc: 'Converta vídeos MOV do iPhone e Apple QuickTime em arquivos MP4 H.264 universais localmente.',
+    meta: {
+      title: 'Converter MOV para MP4 – QuickTime Localmente | OMECY',
+      description:
+        'Converta vídeos MOV do iPhone e QuickTime para MP4 H.264 universal direto no navegador. Grátis, instantâneo e 100% privado, sem enviar arquivos.',
+      h1: 'Conversor de MOV para MP4',
+      subtitle:
+        'Converta vídeos MOV do iPhone e Apple QuickTime em arquivos MP4 H.264 reproduzíveis em qualquer lugar, direto no navegador.',
+    },
+    howToTitle: 'Como usar o Conversor de MOV para MP4',
+    howToSteps: [
+      'Arraste seu vídeo .mov para a caixa acima ou clique em Escolher arquivo — a conversão local começa automaticamente.',
+      'Assista à prévia do clipe MP4 pronto na hora, ou abra Mais configurações para alternar entre Rápido, Equilibrado e Alta qualidade e clique em Aplicar.',
+      'Clique em Baixar MP4 para salvar seu vídeo compatível com todos os dispositivos diretamente no seu aparelho.',
+    ],
+    whyLocalTitle: 'Por que converter MOV para MP4 localmente no OMECY?',
+    whyLocalPoints: [
+      {
+        title: 'Gravações de iPhone e Mac sempre privadas',
+        body: 'Vídeos de família, capturas de tela e gravações de clientes permanecem estritamente na aba do navegador, sem envio para servidores desconhecidos.',
+      },
+      {
+        title: 'Sem barras demoradas de upload de vídeo',
+        body: 'Arquivos MOV costumam ter centenas de megabytes. A transcodificação local em WebAssembly começa imediatamente a partir do disco, sem espera de envio.',
+      },
+      {
+        title: 'Toca em qualquer lugar sem plugins',
+        body: 'Exporta vídeo H.264 padrão com áudio AAC e cabeçalhos faststart de streaming para Windows, Android, smart TVs, Discord e uploads na web.',
+      },
+    ],
+    aboutTitle: 'Sobre converter arquivos MOV da Apple para MP4 padrão',
+    aboutParagraphs: [
+      'MOV é o contêiner QuickTime nativo da Apple usado pelas câmeras do iPhone, pela gravação de tela do macOS, pelo iMovie e pelo Final Cut Pro. Embora o MOV lide muito bem com edições de alta taxa de bits dentro do ecossistema Apple, players do Windows, celulares Android, redes sociais e programas de apresentação frequentemente rejeitam arquivos MOV ou falham ao reproduzir o áudio.',
+      'Converter MOV para MP4 com vídeo H.264 (yuv420p) e áudio AAC transforma essas gravações no formato de vídeo mais compatível da internet. O OMECY ativa a flag faststart do MP4 para que o clipe convertido comece a tocar imediatamente ao ser compartilhado online ou incorporado em sites.',
+    ],
+    faqTitle: 'Perguntas frequentes',
+    faqs: [
+      {
+        question: 'Meus vídeos MOV são enviados para algum servidor durante a conversão?',
+        answer:
+          'Não. O OMECY converte seu arquivo MOV totalmente dentro do navegador usando um motor WebAssembly carregado sob demanda, então suas gravações nunca saem do aparelho.',
+      },
+      {
+        question: 'Funciona com gravações MOV do iPhone e do QuickTime no macOS?',
+        answer:
+          'Sim. A ferramenta converte vídeos padrão da câmera do iPhone, gravações de tela do QuickTime no macOS e arquivos MOV exportados em MP4 H.264 + AAC amplamente compatíveis.',
+      },
+      {
+        question: 'Converter MOV para MP4 também reduz o tamanho do arquivo?',
+        answer:
+          'Na maioria das vezes, sim. Recodificar gravações QuickTime pesadas para MP4 H.264 com a predefinição Equilibrado ou Rápido costuma gerar um arquivo bem menor preservando ótima nitidez.',
+      },
+      {
+        question: 'Posso alterar a qualidade depois que o vídeo terminar de converter?',
+        answer:
+          'Sim. Abra Mais configurações abaixo do player de prévia, escolha Rápido, Equilibrado ou Alta qualidade e clique em Aplicar para gerar o MP4 novamente na hora.',
+      },
+    ],
+    relatedTitle: 'Outras ferramentas de mídia no OMECY',
+  },
+
+  'audio-compressor': {
+    name: 'Compressor de MP3 e Áudio',
+    shortName: 'Compressor de Áudio',
+    cardDesc: 'Reduza o tamanho de arquivos MP3, WAV e M4A localmente com taxa de bits ajustável e exportação ZIP.',
+    meta: {
+      title: 'Compressor de MP3 e Áudio – Reduzir Peso Grátis | OMECY',
+      description:
+        'Comprima arquivos de áudio MP3, WAV e M4A direto no navegador para reduzir o tamanho em e-mails, podcasts e mensagens. Grátis e sem envios.',
+      h1: 'Compressor de MP3 e Áudio',
+      subtitle:
+        'Reduza arquivos pesados de áudio MP3, WAV, M4A e OGG em faixas MP3 leves diretamente no navegador, com zero envios.',
+    },
+    howToTitle: 'Como usar o Compressor de MP3 e Áudio',
+    howToSteps: [
+      'Arraste uma ou mais faixas MP3, WAV, M4A ou OGG acima — o OMECY comprime tudo na hora localmente em uma taxa compacta de 96 kbps.',
+      'Confira a redução exata de tamanho e o player integrado, ou abra Mais configurações para escolher 64, 96, 128 ou 192 kbps e clique em Aplicar.',
+      'Baixe cada faixa MP3 comprimida individualmente ou salve o lote inteiro de uma vez com Baixar tudo (ZIP).',
+    ],
+    whyLocalTitle: 'Por que comprimir áudio localmente no OMECY?',
+    whyLocalPoints: [
+      {
+        title: 'Segurança para voz e podcasts confidenciais',
+        body: 'Reuniões privadas, demos inéditas e locuções de clientes são decodificadas e recodificadas exclusivamente na memória do seu navegador.',
+      },
+      {
+        title: 'Velocidade instantânea com Web Audio nativo',
+        body: 'Combina o decodificador Web Audio nativo do navegador com um codificador MP3 local leve para comprimir vários arquivos rapidamente.',
+      },
+      {
+        title: 'Tamanho pronto para e-mail e mensagens',
+        body: 'Reduza gravações de 320 kbps ou áudios sem compressão em até 70% para anexá-los sem erro em e-mails, WhatsApp ou Discord.',
+      },
+    ],
+    aboutTitle: 'Sobre reduzir o tamanho do áudio sem comprometer a clareza',
+    aboutParagraphs: [
+      'O tamanho de um arquivo de áudio é determinado principalmente pela taxa de bits — a quantidade de kilobits armazenados por segundo de som. Gravações WAV de estúdio e MP3 a 320 kbps preservam o máximo de nuances musicais, mas ultrapassam rápido o limite de anexos de e-mail, deixam páginas lentas e consomem memória desnecessária no celular ao compartilhar falas gravadas.',
+      'Escolher a taxa de bits ideal depende do tipo de gravação. Notas de voz, audiolivros e palestras continuam limpos e inteligíveis em 64 kbps ou 96 kbps com uma queda drástica no peso. Podcasts com vinheta musical e músicas do dia a dia atingem ótimo equilíbrio em 128 kbps, enquanto 192 kbps preserva mais detalhes estéreo para compartilhar músicas.',
+    ],
+    faqTitle: 'Perguntas frequentes',
+    faqs: [
+      {
+        question: 'Quais formatos de áudio posso comprimir com esta ferramenta?',
+        answer:
+          'Você pode comprimir arquivos MP3, WAV, M4A, OGG, AAC e FLAC localmente e exportá-los como faixas MP3 compactas e reproduzíveis em qualquer dispositivo.',
+      },
+      {
+        question: 'Qual taxa de bits traz o melhor equilíbrio entre tamanho e qualidade?',
+        answer:
+          'Use 64 kbps ou 96 kbps para fala, recados de voz e reuniões longas, 128 kbps para podcasts e músicas do cotidiano, ou 192 kbps para preservar mais detalhes musicais.',
+      },
+      {
+        question: 'Posso comprimir vários arquivos de áudio ao mesmo tempo?',
+        answer:
+          'Sim. Arraste várias faixas de uma só vez ou clique em Adicionar mais arquivos, ouça cada faixa comprimida separadamente e baixe o lote inteiro em um único arquivo ZIP.',
+      },
+      {
+        question: 'Minhas gravações de áudio saem do meu computador ou celular?',
+        answer:
+          'Nunca. Toda a decodificação e compressão em MP3 acontece 100% localmente no navegador, sem nenhum envio para servidores ou armazenamento em nuvem.',
+      },
+    ],
+    relatedTitle: 'Outras ferramentas de mídia no OMECY',
+  },
+
+  'png-to-jpg': {
+    name: 'Conversor de PNG para JPG',
+    shortName: 'PNG para JPG',
+    cardDesc: 'Converta imagens PNG pesadas em fotos JPG compactas em lote localmente com fundo personalizável.',
+    meta: {
+      title: 'Converter PNG para JPG – Em Lote no Navegador | OMECY',
+      description:
+        'Converta gráficos PNG transparentes e capturas de tela em fotos JPG leves em lote no navegador, com cor de fundo personalizada e sem envios.',
+      h1: 'Conversor de PNG para JPG',
+      subtitle:
+        'Converta capturas de tela PNG pesadas e gráficos transparentes em fotos JPG leves em lote — 100% localmente no navegador.',
+    },
+    howToTitle: 'Como usar o Conversor de PNG para JPG',
+    howToSteps: [
+      'Arraste uma ou mais imagens .png para a caixa acima — a conversão para JPG nítido começa instantaneamente no seu dispositivo.',
+      'Confira a redução exata de peso, ou abra Mais configurações para ajustar a qualidade JPG e a cor de preenchimento da transparência e clique em Aplicar.',
+      'Clique em Baixar JPG nas fotos individuais ou exporte todos os arquivos convertidos juntos via Baixar tudo (ZIP).',
+    ],
+    whyLocalTitle: 'Por que converter PNG para JPG localmente no OMECY?',
+    whyLocalPoints: [
+      {
+        title: 'Privacidade sem envios para suas capturas',
+        body: 'Notas fiscais, documentos digitalizados, protótipos de apps e capturas pessoais ficam estritamente na aba do navegador, sem nenhuma transmissão externa.',
+      },
+      {
+        title: 'Preenchimento limpo para fundos transparentes',
+        body: 'Como o JPG não suporta transparência alfa, o OMECY preenche áreas transparentes do PNG com branco puro — ou qualquer cor hexadecimal escolhida — evitando bordas pretas.',
+      },
+      {
+        title: 'Conversão em lote instantânea e download ZIP',
+        body: 'O HTML5 Canvas acelerado por hardware converte dezenas de capturas PNG grandes em milissegundos com download ZIP em um clique.',
+      },
+    ],
+    aboutTitle: 'Sobre converter arquivos PNG sem perdas em JPG compactos',
+    aboutParagraphs: [
+      'O formato PNG usa compressão sem perdas e oferece suporte a transparência alfa, sendo ideal para interfaces, logotipos e capturas com texto nítido — mas essas mesmas características frequentemente geram arquivos de vários megabytes em cenas fotográficas ou telas inteiras. Muitos formulários online, marketplaces e plataformas de publicação exigem arquivos JPG mais leves.',
+      'Converter PNG para JPG troca o armazenamento sem perdas por uma compressão fotográfica eficiente, reduzindo normalmente o tamanho do arquivo em 60% a 85% com qualidade visual praticamente indistinguível entre 85% e 90%. Escolher uma cor de fundo limpa em Mais configurações garante que ícones e recortes transparentes se integrem perfeitamente sobre fundos brancos ou da sua marca.',
+    ],
+    faqTitle: 'Perguntas frequentes',
+    faqs: [
+      {
+        question: 'O que acontece com áreas transparentes ao converter PNG para JPG?',
+        answer:
+          'Como o JPG não aceita transparência, o OMECY preenche automaticamente os pixels transparentes com branco sólido (#FFFFFF) por padrão, e você pode escolher preto ou qualquer cor personalizada em Mais configurações.',
+      },
+      {
+        question: 'Quanto menores ficarão meus arquivos JPG em comparação ao PNG?',
+        answer:
+          'Arquivos PNG fotográficos e capturas detalhadas de computador geralmente diminuem de 60% a 85% ao serem convertidos para JPG com qualidade entre 85% e 90%.',
+      },
+      {
+        question: 'Posso converter vários arquivos PNG para JPG de uma vez?',
+        answer:
+          'Sim. Arraste uma pasta inteira de imagens PNG ou clique em Adicionar mais arquivos para converter tudo na hora e salvar o lote completo em um único arquivo ZIP.',
+      },
+      {
+        question: 'Minhas imagens PNG são enviadas para algum servidor externo?',
+        answer:
+          'Não. Toda conversão roda localmente dentro do seu navegador usando a API nativa HTML5 Canvas, portanto seus arquivos nunca saem do dispositivo.',
+      },
+    ],
+    relatedTitle: 'Outras ferramentas de mídia no OMECY',
+  },
 };

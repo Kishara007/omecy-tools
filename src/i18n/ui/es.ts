@@ -44,7 +44,7 @@ export const uiEs: UiDictionary = {
     exploreVideo: 'Explorar herramientas de video',
     exploreAudio: 'Explorar herramientas de audio',
     exploreImage: 'Explorar herramientas de imagen',
-    allToolsHeading: 'Las 12 utilidades multimedia para tu navegador',
+    allToolsHeading: 'Las 15 utilidades multimedia para tu navegador',
     allToolsSubheading:
       'Elige una herramienta específica para empezar al instante. Cada utilidad procesa tus archivos dentro de la pestaña del navegador.',
     whyHeading: 'Diseñado para ofrecer velocidad, privacidad y sencillez',
@@ -75,7 +75,7 @@ export const uiEs: UiDictionary = {
     video: {
       name: 'Herramientas de video',
       navLabel: 'Video',
-      badge: '4 utilidades locales de video',
+      badge: '5 utilidades locales de video',
       meta: {
         title: 'Herramientas de Video Online Gratis y Locales | OMECY',
         description:
@@ -106,7 +106,7 @@ export const uiEs: UiDictionary = {
     audio: {
       name: 'Herramientas de audio',
       navLabel: 'Audio',
-      badge: '4 utilidades locales de audio',
+      badge: '5 utilidades locales de audio',
       meta: {
         title: 'Herramientas de Audio Online – Unir y Cortar | OMECY',
         description:
@@ -137,7 +137,7 @@ export const uiEs: UiDictionary = {
     image: {
       name: 'Herramientas de imagen',
       navLabel: 'Imagen',
-      badge: '4 utilidades locales de imagen',
+      badge: '5 utilidades locales de imagen',
       meta: {
         title: 'Herramientas de Imagen – Comprimir y Convertir | OMECY',
         description:

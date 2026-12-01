@@ -54,14 +54,17 @@ export const HUB_SLUG_TO_CATEGORY: Record<string, CategoryId> = {
 export type ToolSlug =
   | 'video-to-mp3'
   | 'webm-to-mp4'
+  | 'mov-to-mp4'
   | 'video-compressor'
   | 'video-trimmer'
   | 'audio-joiner'
   | 'mp3-cutter'
+  | 'audio-compressor'
   | 'wav-to-mp3'
   | 'm4a-to-mp3'
   | 'image-compressor'
   | 'webp-to-jpg'
+  | 'png-to-jpg'
   | 'heic-to-jpg'
   | 'image-resizer';
 
@@ -71,14 +74,17 @@ export interface ToolRegistryItem {
   icon:
     | 'music-video'
     | 'film-swap'
+    | 'mov-mp4'
     | 'video-compress'
     | 'scissors-video'
     | 'audio-merge'
     | 'waveform-cut'
+    | 'audio-compress'
     | 'wav-mp3'
     | 'm4a-mp3'
     | 'image-compress'
     | 'webp-jpg'
+    | 'png-jpg'
     | 'heic-jpg'
     | 'image-resize';
   usesFfmpeg: boolean;
@@ -99,7 +105,14 @@ export const TOOL_REGISTRY: readonly ToolRegistryItem[] = [
     category: 'video',
     icon: 'film-swap',
     usesFfmpeg: true,
-    related: ['video-compressor', 'video-trimmer', 'video-to-mp3'],
+    related: ['mov-to-mp4', 'video-compressor', 'video-trimmer'],
+  },
+  {
+    slug: 'mov-to-mp4',
+    category: 'video',
+    icon: 'mov-mp4',
+    usesFfmpeg: true,
+    related: ['webm-to-mp4', 'video-compressor', 'video-to-mp3'],
   },
   {
     slug: 'video-compressor',
@@ -128,7 +141,14 @@ export const TOOL_REGISTRY: readonly ToolRegistryItem[] = [
     category: 'audio',
     icon: 'waveform-cut',
     usesFfmpeg: false,
-    related: ['audio-joiner', 'video-to-mp3', 'wav-to-mp3'],
+    related: ['audio-compressor', 'audio-joiner', 'video-to-mp3'],
+  },
+  {
+    slug: 'audio-compressor',
+    category: 'audio',
+    icon: 'audio-compress',
+    usesFfmpeg: false,
+    related: ['mp3-cutter', 'wav-to-mp3', 'm4a-to-mp3'],
   },
   {
     slug: 'wav-to-mp3',
@@ -157,7 +177,14 @@ export const TOOL_REGISTRY: readonly ToolRegistryItem[] = [
     category: 'image',
     icon: 'webp-jpg',
     usesFfmpeg: false,
-    related: ['heic-to-jpg', 'image-compressor', 'image-resizer'],
+    related: ['png-to-jpg', 'heic-to-jpg', 'image-compressor'],
+  },
+  {
+    slug: 'png-to-jpg',
+    category: 'image',
+    icon: 'png-jpg',
+    usesFfmpeg: false,
+    related: ['webp-to-jpg', 'image-compressor', 'image-resizer'],
   },
   {
     slug: 'heic-to-jpg',

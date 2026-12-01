@@ -44,7 +44,7 @@ export const uiZhCn: UiDictionary = {
     exploreVideo: '浏览视频工具',
     exploreAudio: '浏览音频工具',
     exploreImage: '浏览图片工具',
-    allToolsHeading: '全部 12 款浏览器媒体实用工具',
+    allToolsHeading: '全部 15 款浏览器媒体实用工具',
     allToolsSubheading:
       '点击下方任意专注型工具即可立即开始。所有处理都在您当前的浏览器标签页内完成。',
     whyHeading: '专为速度、隐私与简洁体验打造',
@@ -75,7 +75,7 @@ export const uiZhCn: UiDictionary = {
     video: {
       name: '视频工具',
       navLabel: '视频',
-      badge: '4 款本地视频工具',
+      badge: '5 款本地视频工具',
       meta: {
         title: '免费在线视频处理工具 – WebM 转 MP4、提取 MP3 音频、视频压缩与无损裁剪，本地零上传 | OMECY',
         description:
@@ -106,7 +106,7 @@ export const uiZhCn: UiDictionary = {
     audio: {
       name: '音频工具',
       navLabel: '音频',
-      badge: '4 款本地音频工具',
+      badge: '5 款本地音频工具',
       meta: {
         title: '免费在线音频处理工具 – 音频合并、波形裁剪 MP3、WAV 与 M4A 转 MP3，纯本地零上传 | OMECY',
         description:
@@ -137,7 +137,7 @@ export const uiZhCn: UiDictionary = {
     image: {
       name: '图片工具',
       navLabel: '图片',
-      badge: '4 款本地图片工具',
+      badge: '5 款本地图片工具',
       meta: {
         title: '免费在线图片处理工具 – 批量图片压缩、尺寸调整、WebP 与 HEIC 转 JPG，浏览器零上传 | OMECY',
         description:

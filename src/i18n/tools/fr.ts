@@ -773,4 +773,196 @@ export const toolsFr: ToolDictionary = {
     ],
     relatedTitle: 'Autres outils multimédias sur OMECY',
   },
+
+  'mov-to-mp4': {
+    name: 'Convertisseur MOV en MP4',
+    shortName: 'MOV en MP4',
+    cardDesc: 'Convertissez vos vidéos MOV Apple QuickTime et iPhone en fichiers MP4 H.264 universels en local.',
+    meta: {
+      title: 'Convertisseur MOV en MP4 – QuickTime sans envoi | OMECY',
+      description:
+        'Convertissez vos vidéos MOV iPhone et QuickTime en MP4 H.264 universel directement dans votre navigateur. Gratuit, instantané et 100 % privé sans envoi.',
+      h1: 'Convertisseur MOV en MP4',
+      subtitle:
+        'Convertissez vos vidéos MOV Apple QuickTime et iPhone en fichiers MP4 H.264 lisibles partout, directement dans votre navigateur.',
+    },
+    howToTitle: 'Comment utiliser le convertisseur MOV en MP4',
+    howToSteps: [
+      'Déposez votre vidéo .mov dans la zone ci-dessus ou cliquez sur « Choisir un fichier » — la conversion locale démarre automatiquement.',
+      'Visionnez aussitôt le MP4 obtenu, ou ouvrez « Plus de réglages » pour choisir « Rapide », « Équilibré » ou « Haute qualité » puis cliquez sur « Appliquer ».',
+      'Cliquez sur « Télécharger MP4 » pour enregistrer votre vidéo universellement compatible directement sur votre appareil.',
+    ],
+    whyLocalTitle: 'Pourquoi convertir MOV en MP4 localement avec OMECY ?',
+    whyLocalPoints: [
+      {
+        title: 'Vidéos iPhone et Mac strictement privées',
+        body: 'Films de famille, captures d\'écran et séquences clients restent strictement dans votre onglet au lieu d\'être envoyés vers des serveurs cloud inconnus.',
+      },
+      {
+        title: 'Fini les barres d\'envoi interminables',
+        body: 'Les fichiers MOV pèsent souvent plusieurs centaines de mégaoctets. Le transcodage local en WebAssembly démarre aussitôt depuis votre disque, sans attente d\'envoi.',
+      },
+      {
+        title: 'Lecture garantie partout sans plugin',
+        body: 'Exporte une vidéo H.264 standard avec audio AAC et en-tête fast-start pour Windows, Android, téléviseurs connectés, Discord et publications web.',
+      },
+    ],
+    aboutTitle: 'À propos de la conversion des fichiers Apple MOV en MP4 standard',
+    aboutParagraphs: [
+      'MOV est le conteneur natif QuickTime d\'Apple utilisé par l\'appareil photo de l\'iPhone, la capture d\'écran macOS, iMovie et Final Cut Pro. Si le format MOV gère parfaitement les montages à haut débit dans l\'écosystème Apple, les lecteurs Windows, smartphones Android, réseaux sociaux et outils de présentation refusent souvent les fichiers .mov ou n\'en lisent pas la piste audio.',
+      'Convertir un fichier MOV en MP4 avec vidéo H.264 (yuv420p) et audio AAC transforme ces enregistrements dans le format vidéo le plus universel du web. OMECY active également l\'option MP4 fast-start afin que votre clip démarre instantanément lorsqu\'il est partagé en ligne ou intégré sur un site.',
+    ],
+    faqTitle: 'Questions fréquentes',
+    faqs: [
+      {
+        question: 'Mes vidéos MOV sont-elles envoyées sur un serveur pendant la conversion ?',
+        answer:
+          'Non. OMECY convertit votre fichier MOV intégralement dans votre navigateur grâce à un moteur WebAssembly chargé à la demande : vos images ne quittent jamais votre appareil.',
+      },
+      {
+        question: 'Cet outil fonctionne-t-il avec les vidéos MOV d\'iPhone et de macOS QuickTime ?',
+        answer:
+          'Oui. Il convertit les clips filmés sur iPhone, les enregistrements d\'écran QuickTime sur macOS et les exports MOV en fichiers MP4 H.264 + AAC largement compatibles.',
+      },
+      {
+        question: 'Convertir un fichier MOV en MP4 réduit-il aussi sa taille ?',
+        answer:
+          'Souvent, oui. Le réencodage d\'enregistrements QuickTime volumineux en MP4 H.264 avec le profil « Équilibré » ou « Rapide » produit généralement un fichier bien plus léger tout en préservant une image nette.',
+      },
+      {
+        question: 'Puis-je modifier la qualité une fois la conversion terminée ?',
+        answer:
+          'Oui. Ouvrez « Plus de réglages » sous le lecteur d\'aperçu, choisissez « Rapide », « Équilibré » ou « Haute qualité », puis cliquez sur « Appliquer » pour régénérer le MP4 aussitôt.',
+      },
+    ],
+    relatedTitle: 'Autres outils multimédias sur OMECY',
+  },
+
+  'audio-compressor': {
+    name: 'Compresseur MP3 / Audio',
+    shortName: 'Compresseur audio',
+    cardDesc: 'Allégez vos fichiers MP3, WAV et M4A en local avec débit réglable et export par lot en ZIP.',
+    meta: {
+      title: 'Compresseur MP3 et audio – Réduire vos fichiers | OMECY',
+      description:
+        'Compressez vos fichiers audio MP3, WAV et M4A dans votre navigateur pour alléger e-mails, podcasts et partages — gratuit, rapide et sans aucun envoi.',
+      h1: 'Compresseur MP3 / Audio',
+      subtitle:
+        'Allégez vos lourds fichiers MP3, WAV, M4A et OGG en pistes MP3 compactes directement dans votre navigateur, sans aucun envoi.',
+    },
+    howToTitle: 'Comment utiliser le compresseur MP3 / Audio',
+    howToSteps: [
+      'Déposez une ou plusieurs pistes MP3, WAV, M4A ou OGG ci-dessus — OMECY les compresse aussitôt en local à un débit compact de 96 kbps.',
+      'Vérifiez le gain de taille en direct et réécoutez dans le lecteur intégré, ou ouvrez « Plus de réglages » pour choisir 64, 96, 128 ou 192 kbps puis cliquez sur « Appliquer ».',
+      'Téléchargez chaque piste MP3 compressée individuellement ou enregistrez tout le lot d\'un coup via « Tout télécharger (ZIP) ».',
+    ],
+    whyLocalTitle: 'Pourquoi compresser l\'audio localement avec OMECY ?',
+    whyLocalPoints: [
+      {
+        title: 'Voix et podcasts confidentiels protégés',
+        body: 'Réunions privées, maquettes inédites et voix off clients sont décodées et réencodées exclusivement dans la mémoire de votre navigateur.',
+      },
+      {
+        title: 'Vitesse instantanée via Web Audio natif',
+        body: 'Associe le décodeur Web Audio intégré à votre navigateur et un encodeur MP3 local léger pour compresser plusieurs fichiers rapidement.',
+      },
+      {
+        title: 'Tailles adaptées aux e-mails et messageries',
+        body: 'Allégez jusqu\'à 70 % vos enregistrements en 320 kbps ou mémos vocaux non compressés pour les joindre facilement par e-mail, WhatsApp ou Discord.',
+      },
+    ],
+    aboutTitle: 'Réduire le poids d\'un fichier audio sans sacrifier sa clarté',
+    aboutParagraphs: [
+      'Le poids d\'un fichier audio dépend principalement de son débit binaire (bitrate), c\'est-à-dire le nombre de kilobits stockés par seconde de son. Les enregistrements studio WAV et les MP3 à 320 kbps préservent un maximum de nuances musicales, mais dépassent vite la limite des pièces jointes, ralentissent les pages web et occupent inutilement le stockage mobile pour de la voix.',
+      'Le bon débit cible dépend de votre contenu. Mémos vocaux, livres audio et cours enregistrés restent clairs et intelligibles à 64 ou 96 kbps tout en réduisant fortement leur taille. Les podcasts avec habillage musical et les morceaux du quotidien trouvent un excellent équilibre à 128 kbps, tandis que 192 kbps conserve davantage de richesse stéréo pour la musique.',
+    ],
+    faqTitle: 'Questions fréquentes',
+    faqs: [
+      {
+        question: 'Quels formats audio puis-je compresser avec cet outil ?',
+        answer:
+          'Vous pouvez compresser localement des fichiers MP3, WAV, M4A, OGG, AAC et FLAC pour les exporter en pistes MP3 légères et lisibles partout.',
+      },
+      {
+        question: 'Quel débit offre le meilleur compromis entre poids et qualité ?',
+        answer:
+          'Utilisez 64 ou 96 kbps pour la parole, les notes vocales et les longues réunions, 128 kbps pour les podcasts et la musique courante, ou 192 kbps pour préserver plus de détails musicaux.',
+      },
+      {
+        question: 'Puis-je compresser plusieurs fichiers audio en même temps ?',
+        answer:
+          'Oui. Déposez plusieurs pistes d\'un coup ou cliquez sur « Ajouter d\'autres fichiers », écoutez chaque piste compressée séparément et téléchargez tout le lot dans une seule archive ZIP.',
+      },
+      {
+        question: 'Mes enregistrements audio quittent-ils mon ordinateur ou mon téléphone ?',
+        answer:
+          'Jamais. L\'intégralité du décodage et de la compression MP3 se déroule à 100 % dans votre navigateur, sans aucun envoi serveur ni stockage cloud.',
+      },
+    ],
+    relatedTitle: 'Autres outils multimédias sur OMECY',
+  },
+
+  'png-to-jpg': {
+    name: 'Convertisseur PNG en JPG',
+    shortName: 'PNG en JPG',
+    cardDesc: 'Convertissez par lot vos lourds PNG en photos JPG légères avec couleur de fond personnalisée.',
+    meta: {
+      title: 'Convertisseur PNG en JPG – Par lot et sans envoi | OMECY',
+      description:
+        'Convertissez par lot vos graphismes PNG transparents et captures d\'écran en images JPG légères dans votre navigateur, avec fond au choix et sans envoi.',
+      h1: 'Convertisseur PNG en JPG',
+      subtitle:
+        'Convertissez par lot vos lourdes captures d\'écran PNG et graphismes transparents en photos JPG légères — 100 % localement dans votre navigateur.',
+    },
+    howToTitle: 'Comment utiliser le convertisseur PNG en JPG',
+    howToSteps: [
+      'Déposez une ou plusieurs images .png dans la zone ci-dessus — la conversion en JPG net démarre instantanément sur votre appareil.',
+      'Consultez la réduction exacte du poids, ou ouvrez « Plus de réglages » pour ajuster la qualité JPG et la couleur de fond pour la transparence, puis cliquez sur « Appliquer ».',
+      'Cliquez sur « Télécharger JPG » pour chaque image ou exportez tous vos fichiers convertis d\'un seul coup via « Tout télécharger (ZIP) ».',
+    ],
+    whyLocalTitle: 'Pourquoi convertir PNG en JPG localement avec OMECY ?',
+    whyLocalPoints: [
+      {
+        title: 'Captures d\'écran confidentielles sans envoi',
+        body: 'Factures, pièces d\'identité, maquettes d\'applications et captures personnelles restent strictement dans votre onglet, sans aucun transfert distant.',
+      },
+      {
+        title: 'Remplissage propre de la transparence',
+        body: 'Comme le JPG ne gère pas la transparence alpha, OMECY remplit les zones transparentes en blanc pur — ou dans la teinte hexadécimale de votre choix — pour éviter tout contour noir.',
+      },
+      {
+        title: 'Conversion par lot instantanée et export ZIP',
+        body: 'Le rendu HTML5 Canvas accéléré par le matériel convertit des dizaines de lourdes captures PNG en quelques millisecondes avec téléchargement ZIP en un clic.',
+      },
+    ],
+    aboutTitle: 'À propos de la conversion PNG sans perte vers un JPG léger',
+    aboutParagraphs: [
+      'Le format PNG utilise une compression sans perte et prend en charge la transparence alpha, ce qui le rend idéal pour les éléments d\'interface, logos et captures de texte nettes. Toutefois, ces mêmes atouts produisent souvent des fichiers de plusieurs mégaoctets pour les scènes photographiques ou captures plein écran, alors que de nombreux formulaires, places de marché et CMS exigent des fichiers JPG plus légers.',
+      'Convertir un PNG en JPG remplace le stockage sans perte par une compression photographique efficace, réduisant souvent le poids de 60 % à 85 % pour une qualité visuelle quasi identique entre 85 % et 90 %. Le choix d\'une couleur de fond dans « Plus de réglages » garantit en outre une intégration impeccable des icônes et visuels détourés sur fond blanc ou coloré.',
+    ],
+    faqTitle: 'Questions fréquentes',
+    faqs: [
+      {
+        question: 'Que deviennent les zones transparentes lors de la conversion PNG en JPG ?',
+        answer:
+          'Comme le JPG ne gère pas la transparence, OMECY remplit automatiquement les pixels transparents en blanc uni (#FFFFFF) par défaut, et vous pouvez choisir le noir ou toute autre couleur dans « Plus de réglages ».',
+      },
+      {
+        question: 'Quelle réduction de taille puis-je attendre en passant du PNG au JPG ?',
+        answer:
+          'Les PNG photographiques et les captures d\'écran détaillées perdent généralement de 60 % à 85 % de leur poids une fois convertis en JPG à 85 %–90 % de qualité.',
+      },
+      {
+        question: 'Puis-je convertir plusieurs fichiers PNG en JPG en même temps ?',
+        answer:
+          'Oui. Déposez tout un dossier d\'images PNG ou cliquez sur « Ajouter d\'autres fichiers » pour les convertir instantanément et tout enregistrer dans une seule archive ZIP.',
+      },
+      {
+        question: 'Mes images PNG sont-elles envoyées vers un serveur externe ?',
+        answer:
+          'Non. Chaque conversion s\'effectue localement dans votre navigateur via l\'API native HTML5 Canvas : vos fichiers ne quittent jamais votre appareil.',
+      },
+    ],
+    relatedTitle: 'Autres outils multimédias sur OMECY',
+  },
 };

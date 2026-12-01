@@ -134,6 +134,14 @@ export async function convertWebpToJpg(
   return await canvasToBlob(canvas, 'image/jpeg', Math.max(0.1, Math.min(1, qualityPercent / 100)));
 }
 
+export async function convertPngToJpg(
+  file: File,
+  qualityPercent: number,
+  bgColor = '#FFFFFF'
+): Promise<Blob> {
+  return convertWebpToJpg(file, qualityPercent, bgColor);
+}
+
 let heicDecoderLoaded = false;
 
 export async function convertHeicToJpg(

@@ -12,14 +12,17 @@ const HUB_SLUGS = ['video-tools', 'audio-tools', 'image-tools'];
 const TOOL_SLUGS = [
   'video-to-mp3',
   'webm-to-mp4',
+  'mov-to-mp4',
   'video-compressor',
   'video-trimmer',
   'audio-joiner',
   'mp3-cutter',
+  'audio-compressor',
   'wav-to-mp3',
   'm4a-to-mp3',
   'image-compressor',
   'webp-to-jpg',
+  'png-to-jpg',
   'heic-to-jpg',
   'image-resizer',
 ];
@@ -392,7 +395,7 @@ if (existsSync(astroAssetsDir)) {
   const jsFiles = readdirSync(astroAssetsDir).filter((f) => f.endsWith('.js'));
   for (const f of jsFiles) {
     // Only check initial component island chunks (e.g. VideoToMp3.*.js)
-    if (/^(VideoToMp3|WebmToMp4|VideoCompressor|VideoTrimmer|AudioJoiner|Mp3Cutter|WavToMp3|M4aToMp3|ImageCompressor|WebpToJpg|HeicToJpg|ImageResizer)\./i.test(f)) {
+    if (/^(VideoToMp3|WebmToMp4|MovToMp4|VideoCompressor|VideoTrimmer|AudioJoiner|Mp3Cutter|AudioCompressor|WavToMp3|M4aToMp3|ImageCompressor|WebpToJpg|PngToJpg|HeicToJpg|ImageResizer)\./i.test(f)) {
       const content = readFileSync(join(astroAssetsDir, f), 'utf-8');
       if (content.includes('ffmpeg-core.wasm')) {
         stats.initialIslandBundlesWithFfmpeg++;

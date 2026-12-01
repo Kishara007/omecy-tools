@@ -44,7 +44,7 @@ export const uiPt: UiDictionary = {
     exploreVideo: 'Explorar ferramentas de vídeo',
     exploreAudio: 'Explorar ferramentas de áudio',
     exploreImage: 'Explorar ferramentas de imagem',
-    allToolsHeading: 'Todos os 12 utilitários de mídia no navegador',
+    allToolsHeading: 'Todos os 15 utilitários de mídia no navegador',
     allToolsSubheading:
       'Escolha uma ferramenta específica abaixo para começar na hora. Cada utilitário processa seus arquivos dentro da aba do navegador.',
     whyHeading: 'Feito para velocidade, privacidade e simplicidade',
@@ -75,7 +75,7 @@ export const uiPt: UiDictionary = {
     video: {
       name: 'Ferramentas de vídeo',
       navLabel: 'Vídeo',
-      badge: '4 utilitários locais de vídeo',
+      badge: '5 utilitários locais de vídeo',
       meta: {
         title: 'Ferramentas de Vídeo Online – Converter e Cortar | OMECY',
         description:
@@ -106,7 +106,7 @@ export const uiPt: UiDictionary = {
     audio: {
       name: 'Ferramentas de áudio',
       navLabel: 'Áudio',
-      badge: '4 utilitários locais de áudio',
+      badge: '5 utilitários locais de áudio',
       meta: {
         title: 'Ferramentas de Áudio Online – Cortar e Juntar | OMECY',
         description:
@@ -137,7 +137,7 @@ export const uiPt: UiDictionary = {
     image: {
       name: 'Ferramentas de imagem',
       navLabel: 'Imagem',
-      badge: '4 utilitários locais de imagem',
+      badge: '5 utilitários locais de imagem',
       meta: {
         title: 'Ferramentas de Imagem – Comprimir e Converter | OMECY',
         description:

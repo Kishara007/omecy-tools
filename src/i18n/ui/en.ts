@@ -44,7 +44,7 @@ export const uiEn: UiDictionary = {
     exploreVideo: 'Explore Video Tools',
     exploreAudio: 'Explore Audio Tools',
     exploreImage: 'Explore Image Tools',
-    allToolsHeading: 'All 12 Browser Media Utilities',
+    allToolsHeading: 'All 15 Browser Media Utilities',
     allToolsSubheading:
       'Pick a focused tool below to start immediately. Every utility processes files inside your browser tab.',
     whyHeading: 'Built for Speed, Privacy, and Simplicity',
@@ -75,7 +75,7 @@ export const uiEn: UiDictionary = {
     video: {
       name: 'Video Tools',
       navLabel: 'Video',
-      badge: '4 Local Video Utilities',
+      badge: '5 Local Video Utilities',
       meta: {
         title: 'Free Online Video Tools – Convert, Trim & Compress | OMECY',
         description:
@@ -106,7 +106,7 @@ export const uiEn: UiDictionary = {
     audio: {
       name: 'Audio Tools',
       navLabel: 'Audio',
-      badge: '4 Local Audio Utilities',
+      badge: '5 Local Audio Utilities',
       meta: {
         title: 'Free Online Audio Tools – Cut, Join & Convert MP3 | OMECY',
         description:
@@ -137,7 +137,7 @@ export const uiEn: UiDictionary = {
     image: {
       name: 'Image Tools',
       navLabel: 'Image',
-      badge: '4 Local Image Utilities',
+      badge: '5 Local Image Utilities',
       meta: {
         title: 'Free Online Image Tools – Compress & Convert Photos | OMECY',
         description:

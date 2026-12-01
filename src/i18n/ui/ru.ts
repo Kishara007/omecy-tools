@@ -44,7 +44,7 @@ export const uiRu: UiDictionary = {
     exploreVideo: 'Открыть видео-инструменты',
     exploreAudio: 'Открыть аудио-инструменты',
     exploreImage: 'Открыть фото-инструменты',
-    allToolsHeading: 'Все 12 медиа-инструментов в браузере',
+    allToolsHeading: 'Все 15 медиа-инструментов в браузере',
     allToolsSubheading:
       'Выберите нужный инструмент ниже и начните сразу. Вся обработка выполняется внутри открытой вкладки браузера.',
     whyHeading: 'Создано ради скорости, приватности и простоты',
@@ -75,7 +75,7 @@ export const uiRu: UiDictionary = {
     video: {
       name: 'Инструменты для видео',
       navLabel: 'Видео',
-      badge: '4 локальных видео-инструмента',
+      badge: '5 локальных видео-инструментов',
       meta: {
         title: 'Видео-инструменты онлайн — сжатие и обрезка | OMECY',
         description:
@@ -106,7 +106,7 @@ export const uiRu: UiDictionary = {
     audio: {
       name: 'Инструменты для аудио',
       navLabel: 'Аудио',
-      badge: '4 локальных аудио-инструмента',
+      badge: '5 локальных аудио-инструментов',
       meta: {
         title: 'Аудио-инструменты онлайн — обрезка, склейка MP3 | OMECY',
         description:
@@ -137,7 +137,7 @@ export const uiRu: UiDictionary = {
     image: {
       name: 'Инструменты для изображений',
       navLabel: 'Фото',
-      badge: '4 локальных фото-инструмента',
+      badge: '5 локальных фото-инструментов',
       meta: {
         title: 'Онлайн-инструменты для фото — сжатие и JPG | OMECY',
         description:
